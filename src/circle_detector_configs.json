@@ -1,0 +1,143 @@
+{
+  "配置1": {
+    "blur_kernel": 9,
+    "min_radius": 10,
+    "max_radius": 100,
+    "param1": 37,
+    "param2": 15,
+    "brightness": 0.5,
+    "contrast": 2.0,
+    "field_width": 1400.0
+  },
+  "1400top1": {
+    "blur_kernel": 17,
+    "min_radius": 23,
+    "max_radius": 62,
+    "param1": 139,
+    "param2": 13,
+    "brightness": 2.0,
+    "contrast": 1.8,
+    "field_width": 1400.0
+  },
+  "700bot1": {
+    "blur_kernel": 41,
+    "min_radius": 22,
+    "max_radius": 57,
+    "param1": 37,
+    "param2": 14,
+    "brightness": 1.4,
+    "contrast": 5.2,
+    "field_width": 700.0
+  },
+  "1400top2": {
+    "blur_kernel": 21,
+    "min_radius": 20,
+    "max_radius": 57,
+    "param1": 124,
+    "param2": 14,
+    "brightness": 0.1,
+    "contrast": 6.4,
+    "field_width": 1400.0
+  },
+  "700top2": {
+    "blur_kernel": 19,
+    "min_radius": 35,
+    "max_radius": 85,
+    "param1": 147,
+    "param2": 16,
+    "brightness": 0.6,
+    "contrast": 2.9,
+    "field_width": 700.0
+  },
+  "700top3": {
+    "blur_kernel": 21,
+    "min_radius": 37,
+    "max_radius": 51,
+    "param1": 91,
+    "param2": 16,
+    "brightness": 0.6,
+    "contrast": 5.6,
+    "field_width": 700.0
+  },
+  "1400bot_steel": {
+    "blur_kernel": 13,
+    "min_radius": 19,
+    "max_radius": 40,
+    "param1": 100,
+    "param2": 15,
+    "brightness": 0.9,
+    "contrast": 6.2,
+    "field_width": 1400.0,
+    "user_circle_enabled": true,
+    "user_circle_radius_offset": 10,
+    "user_circle": [
+      417,
+      362,
+      29
+    ]
+  },
+  "1400top_steel": {
+    "blur_kernel": 11,
+    "min_radius": 23,
+    "max_radius": 62,
+    "param1": 139,
+    "param2": 23,
+    "brightness": 0.6,
+    "contrast": 3.3,
+    "field_width": 1400.0,
+    "user_circle_enabled": false,
+    "user_circle_radius_offset": 10,
+    "user_circle": null
+  },
+  "217top": {
+    "blur_kernel": 17,
+    "min_radius": 40,
+    "max_radius": 60,
+    "param1": 100,
+    "param2": 15,
+    "brightness": 1.6,
+    "contrast": 4.4,
+    "field_width": 217.0,
+    "user_circle_enabled": true,
+    "user_circle_radius_offset": 10,
+    "user_circle": [
+      238,
+      256,
+      50
+    ]
+  },
+  "217bot1": {
+    "blur_kernel": 19,
+    "min_radius": 58,
+    "max_radius": 78,
+    "param1": 106,
+    "param2": 13,
+    "brightness": 0.1,
+    "contrast": 10.0,
+    "field_width": 217.0,
+    "user_circle_enabled": true,
+    "user_circle_radius_offset": 10,
+    "user_circle": [
+      275,
+      224,
+      68
+    ]
+  },
+  "300bot1": {
+    "blur_kernel": 43,
+    "min_radius": 100,
+    "max_radius": 184,
+    "param1": 43,
+    "param2": 12,
+    "brightness": 0.2,
+    "contrast": 10.0,
+    "field_width": 300.0,
+    "user_circle_enabled": true,
+    "user_circle_radius_offset": 12,
+    "user_circle": [
+      267,
+      241,
+      172
+    ]
+  }
+}

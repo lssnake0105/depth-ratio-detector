@@ -1,0 +1,85 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+.venv/
+venv/
+env/
+myenv/
+.ipynb_checkpoints/
+
+# Packaging and builds
+build/
+dist/
+*.spec
+*.egg-info/
+*.whl
+
+# PyInstaller artifacts
+*.pkg
+*.pyz
+*.toc
+xref-*.html
+warn-*.txt
+
+# Node
+node_modules/
+
+# IDE and editor state
+.vscode/
+.idea/
+.cursor/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Local archives
+archive_local/
+*_old/
+*old*
+*backup*
+*.bak
+*copy*
+*副本*
+
+# Data and outputs
+data/raw/
+data/interim/
+datasets/
+dataset/
+images/
+outputs/
+runs/
+logs/
+checkpoints/
+weights/
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.h5
+*.pkl
+
+# Large packaged files
+*.zip
+*.rar
+*.7z
+*.tar
+*.gz
+*.exe
+
+# Secrets
+.env
+*.key
+*.pem
+secrets.*
+config.local.*
+*token*
+*secret*
+*password*
