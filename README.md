@@ -34,29 +34,31 @@ I implemented and iterated the image-processing workflow, including circle detec
 
 ```text
 depth-ratio-detector/
-├── README.md
-├── .gitignore
-├── LICENSE
-├── requirements.txt
-├── src/
-│   ├── circle_detector_gui.py
-│   ├── circle_detection_cli.py
-│   ├── depth_ratio_calculator.py
-│   ├── circle_detector_configs.json
-│   └── line_intensity_profile.m
-├── docs/
-│   └── original_design_prompt.md
-├── assets/
-│   └── sample_input.jpg
-├── results/
-│   ├── sample_detected_bottom.jpg
-│   ├── sample_circle_top.txt
-│   └── sample_circle_bottom.txt
-├── data/
-│   └── README.md
-├── models/
-│   └── README.md
-└── archive_local/
+|-- README.md
+|-- .gitignore
+|-- LICENSE
+|-- requirements.txt
+|-- src/
+|   |-- circle_detector_gui.py
+|   |-- circle_detection_cli.py
+|   |-- depth_ratio_calculator.py
+|   |-- circle_detector_configs.json
+|   `-- line_intensity_profile.m
+|-- docs/
+|   `-- original_design_prompt.md
+|-- assets/
+|   `-- sample_input.jpg
+|-- results/
+|   |-- Laser_179_result.jpg
+|   |-- 检测程序截图单个孔.png
+|   |-- sample_detected_bottom.jpg
+|   |-- sample_circle_top.txt
+|   `-- sample_circle_bottom.txt
+|-- data/
+|   `-- README.md
+|-- models/
+|   `-- README.md
+`-- archive_local/
 ```
 
 ## Installation
@@ -97,7 +99,13 @@ python src/circle_detection_cli.py path/to/image.tif --output results/output_cir
 
 ## Results
 
-Representative result files are kept in `results/`. The sample output image shows an annotated detection result, while the text files store measured circle coordinates and radii from a sample pair.
+Representative result files are kept in `results/`. The newer result images below show the single-pore GUI workflow and an annotated detection output.
+
+![Single-pore GUI workflow](results/检测程序截图单个孔.png)
+
+![Annotated detection result](results/Laser_179_result.jpg)
+
+Older sample files are also retained:
 
 ```text
 results/sample_detected_bottom.jpg
